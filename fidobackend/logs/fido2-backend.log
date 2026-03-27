@@ -1,0 +1,122 @@
+2026-03-27 13:03:17.401 [background-preinit] INFO  o.h.validator.internal.util.Version [cid=?] [rp=?] [user=?] - HV000001: Hibernate Validator 8.0.1.Final
+2026-03-27 13:03:17.420 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] - Starting Fido2Application using Java 25.0.1 with PID 18406 (/Users/balak/work/fidobackend/target/classes started by balak in /Users/balak/work/fidobackend)
+2026-03-27 13:03:17.421 [main] DEBUG com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-03-27 13:03:17.421 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] - No active profile set, falling back to 1 default profile: "default"
+2026-03-27 13:03:17.745 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [cid=?] [rp=?] [user=?] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-27 13:03:17.769 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [cid=?] [rp=?] [user=?] - Finished Spring Data repository scanning in 22 ms. Found 4 JPA repository interfaces.
+2026-03-27 13:03:18.046 [main] INFO  o.s.b.w.embedded.tomcat.TomcatWebServer [cid=?] [rp=?] [user=?] - Tomcat initialized with port 8080 (http)
+2026-03-27 13:03:18.050 [main] INFO  o.apache.coyote.http11.Http11NioProtocol [cid=?] [rp=?] [user=?] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-27 13:03:18.050 [main] INFO  o.apache.catalina.core.StandardService [cid=?] [rp=?] [user=?] - Starting service [Tomcat]
+2026-03-27 13:03:18.051 [main] INFO  org.apache.catalina.core.StandardEngine [cid=?] [rp=?] [user=?] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-27 13:03:18.074 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [cid=?] [rp=?] [user=?] - Initializing Spring embedded WebApplicationContext
+2026-03-27 13:03:18.074 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext [cid=?] [rp=?] [user=?] - Root WebApplicationContext: initialization completed in 631 ms
+2026-03-27 13:03:18.168 [main] INFO  com.zaxxer.hikari.HikariDataSource [cid=?] [rp=?] [user=?] - FidoHikariPool - Starting...
+2026-03-27 13:03:18.212 [main] INFO  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Added connection org.mariadb.jdbc.Connection@38c460e8
+2026-03-27 13:03:18.213 [main] INFO  com.zaxxer.hikari.HikariDataSource [cid=?] [rp=?] [user=?] - FidoHikariPool - Start completed.
+2026-03-27 13:03:18.240 [main] INFO  o.f.core.internal.license.VersionPrinter [cid=?] [rp=?] [user=?] - Flyway Community Edition 9.22.3 by Redgate
+2026-03-27 13:03:18.240 [main] INFO  o.f.core.internal.license.VersionPrinter [cid=?] [rp=?] [user=?] - See release notes here: https://rd.gt/416ObMi
+2026-03-27 13:03:18.240 [main] INFO  o.f.core.internal.license.VersionPrinter [cid=?] [rp=?] [user=?] - 
+2026-03-27 13:03:18.255 [main] INFO  org.flywaydb.core.FlywayExecutor [cid=?] [rp=?] [user=?] - Database: jdbc:mariadb://localhost:3307/fidodb (MariaDB 12.2)
+2026-03-27 13:03:18.260 [main] WARN  o.f.core.internal.database.base.Database [cid=?] [rp=?] [user=?] - Flyway upgrade recommended: MariaDB 12.2 is newer than this version of Flyway and support has not been tested. The latest supported version of MariaDB is 10.11.
+2026-03-27 13:03:18.275 [main] INFO  o.f.core.internal.command.DbValidate [cid=?] [rp=?] [user=?] - Successfully validated 2 migrations (execution time 00:00.011s)
+2026-03-27 13:03:18.282 [main] INFO  o.f.core.internal.command.DbMigrate [cid=?] [rp=?] [user=?] - Current version of schema `fidodb`: 1
+2026-03-27 13:03:18.293 [main] INFO  o.f.core.internal.command.DbMigrate [cid=?] [rp=?] [user=?] - Migrating schema `fidodb` to version "2 - multi rp support"
+2026-03-27 13:03:18.325 [main] INFO  o.f.core.internal.command.DbMigrate [cid=?] [rp=?] [user=?] - Successfully applied 1 migration to schema `fidodb`, now at version v2 (execution time 00:00.023s)
+2026-03-27 13:03:18.367 [main] INFO  o.hibernate.jpa.internal.util.LogHelper [cid=?] [rp=?] [user=?] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-27 13:03:18.384 [main] INFO  org.hibernate.Version [cid=?] [rp=?] [user=?] - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-27 13:03:18.396 [main] INFO  o.h.c.internal.RegionFactoryInitiator [cid=?] [rp=?] [user=?] - HHH000026: Second-level cache disabled
+2026-03-27 13:03:18.484 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo [cid=?] [rp=?] [user=?] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-27 13:03:18.870 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [cid=?] [rp=?] [user=?] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-27 13:03:18.883 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [cid=?] [rp=?] [user=?] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-27 13:03:19.075 [main] DEBUG com.example.fido2.config.WebAuthnConfig [cid=?] [rp=?] [user=?] - Creating shared WebAuthn4J ObjectConverter bean
+2026-03-27 13:03:19.095 [main] INFO  com.example.fido2.config.WebAuthnConfig [cid=?] [rp=?] [user=?] - Initialising WebAuthnManager (non-strict / development mode)
+2026-03-27 13:03:19.101 [main] INFO  c.e.f.a.o.w.WebAuthnManagerAdapter [cid=?] [rp=?] [user=?] - WebAuthnManagerAdapter initialised
+2026-03-27 13:03:19.113 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory [cid=?] [rp=?] [user=?] - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-27 13:03:19.350 [main] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping [cid=?] [rp=?] [user=?] - Adding welcome page: class path resource [static/index.html]
+2026-03-27 13:03:19.550 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver [cid=?] [rp=?] [user=?] - Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-03-27 13:03:19.581 [main] INFO  o.apache.coyote.http11.Http11NioProtocol [cid=?] [rp=?] [user=?] - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-27 13:03:19.589 [main] INFO  o.s.b.w.embedded.tomcat.TomcatWebServer [cid=?] [rp=?] [user=?] - Tomcat started on port 8080 (http) with context path ''
+2026-03-27 13:03:19.602 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] - Started Fido2Application in 2.394 seconds (process running for 2.558)
+2026-03-27 13:03:19.642 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] - ═══════════════════════════════════════════════════════════
+2026-03-27 13:03:19.642 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] -   FIDO2 Backend Server started successfully
+2026-03-27 13:03:19.642 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] -   Frontend UI : http://localhost:8080/index.html
+2026-03-27 13:03:19.642 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] -   Health      : http://localhost:8080/actuator/health
+2026-03-27 13:03:19.642 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] -   API base    : http://localhost:8080/api/v1
+2026-03-27 13:03:19.642 [main] INFO  com.example.fido2.Fido2Application [cid=?] [rp=?] [user=?] - ═══════════════════════════════════════════════════════════
+2026-03-27 13:04:13.340 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [cid=?] [rp=?] [user=?] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-27 13:04:13.340 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet [cid=?] [rp=?] [user=?] - Initializing Servlet 'dispatcherServlet'
+2026-03-27 13:04:13.341 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet [cid=?] [rp=?] [user=?] - Completed initialization in 1 ms
+2026-03-27 13:04:13.489 [http-nio-8080-exec-3] ERROR c.e.f.a.in.web.GlobalExceptionHandler [cid=d39311bc-dfb6-4508-8d34-9fe9453ac641] [rp=?] [user=?] - Unexpected error
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at com.example.fido2.adapter.in.web.filter.FidoBasicAuthFilter.doFilter(FidoBasicAuthFilter.java:63)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at com.example.fido2.adapter.in.web.filter.RequestLoggingFilter.doFilter(RequestLoggingFilter.java:56)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-03-27 13:21:18.253 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Retrograde clock change detected (housekeeper delta=29s807ms), soft-evicting connections from pool.
+2026-03-27 13:25:40.524 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m22s236ms).
+2026-03-27 13:27:00.014 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m19s490ms).
+2026-03-27 13:28:54.494 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m24s471ms).
+2026-03-27 13:30:05.269 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m10s775ms).
+2026-03-27 13:31:56.249 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m20s973ms).
+2026-03-27 13:48:07.513 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=15m41s262ms).
+2026-03-27 14:04:27.407 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=16m19s894ms).
+2026-03-27 14:12:15.420 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=6m48s3ms).
+2026-03-27 14:24:35.683 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m20s130ms).
+2026-03-27 14:26:48.946 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=2m13s262ms).
+2026-03-27 14:28:31.706 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m12s750ms).
+2026-03-27 14:30:11.751 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1m10s34ms).
+2026-03-27 14:32:28.091 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=2m16s340ms).
+2026-03-27 15:45:26.172 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1h12m58s80ms).
+2026-03-27 15:48:49.530 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=3m23s359ms).
+2026-03-27 16:50:31.447 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=1h1m41s917ms).
+2026-03-27 16:54:03.911 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=3m32s464ms).
+2026-03-27 17:34:30.442 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=40m26s531ms).
+2026-03-27 17:46:11.300 [FidoHikariPool housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [cid=?] [rp=?] [user=?] - FidoHikariPool - Thread starvation or clock leap detected (housekeeper delta=11m40s858ms).
